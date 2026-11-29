@@ -1,9 +1,8 @@
 ### 안녕하세요, 박시온입니다 👋
 
-RTL을 짜고, FPGA 보드에 올려 돌려 보고, 45nm 공정으로 합성까지 해 보면서 하드웨어 설계를 공부하고 있어요.
-
 - 🎓 경희대학교 전자공학과 4학년
 - 🔭 관심 분야: 디지털 설계 · FPGA · SoC · AI 가속기
+- 🌱 최근: 45nm SRAM macro 설계, JTAG TAP RTL
 - 📫 sionsion29@gmail.com
 
 ![Verilog](https://img.shields.io/badge/Verilog-1f6feb?style=flat-square) ![SystemVerilog](https://img.shields.io/badge/SystemVerilog-1f6feb?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
