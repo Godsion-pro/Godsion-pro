@@ -1,8 +1,7 @@
 ### 안녕하세요, 박시온입니다 👋
 
-- 🎓 경희대학교 전자공학과 4학년
+- 🎓 경희대학교 전자공학과
 - 🔭 관심 분야: 디지털 설계 · FPGA · SoC · AI 가속기
-- 🌱 최근: 45nm SRAM macro 설계, JTAG TAP RTL
 - 📫 sionsion29@gmail.com
 
 ![Verilog](https://img.shields.io/badge/Verilog-1f6feb?style=flat-square) ![SystemVerilog](https://img.shields.io/badge/SystemVerilog-1f6feb?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
