@@ -1,23 +1,24 @@
-## 박시온 | Digital Design · FPGA · SoC
+### 안녕하세요, 박시온입니다 👋
 
-경희대학교 전자공학과 4학년. RTL 설계 → FPGA 구현 / ASIC 합성(45nm)까지 직접 돌려본 프로젝트들입니다.
+RTL을 짜고, FPGA 보드에 올려 돌려 보고, 45nm 공정으로 합성까지 해 보면서 하드웨어 설계를 공부하고 있어요.
 
-**HDL** Verilog · SystemVerilog  
-**FPGA** Vivado (Zynq-7000) · Quartus (DE2)  
-**ASIC** Synopsys DC · Cadence Genus · Innovus · Virtuoso · Calibre/PVS  
-**Sim/Verif** Icarus · Xcelium · Verilator(C++) · Python golden model  
+- 🎓 경희대학교 전자공학과 4학년
+- 🔭 관심 분야: 디지털 설계 · FPGA · SoC · AI 가속기
+- 🌱 최근: 45nm SRAM macro 설계, JTAG TAP RTL
+- 📫 sionsion29@gmail.com
 
-### Projects
+![Verilog](https://img.shields.io/badge/Verilog-1f6feb?style=flat-square) ![SystemVerilog](https://img.shields.io/badge/SystemVerilog-1f6feb?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Vivado](https://img.shields.io/badge/Vivado-E01F27?style=flat-square) ![Quartus](https://img.shields.io/badge/Quartus-0071C5?style=flat-square) ![Synopsys DC](https://img.shields.io/badge/Synopsys_DC-5A2D82?style=flat-square) ![Cadence](https://img.shields.io/badge/Genus_·_Innovus_·_Virtuoso-C4122F?style=flat-square)
 
-| Project | 내용 |
-|---|---|
-| [zynq-mnist-cnn-accelerator](https://github.com/Godsion-pro/zynq-mnist-cnn-accelerator) | Zynq int8 MNIST CNN 추론 가속기 — Cortex-A9 대비 13.33× |
-| [snn_cnn_CASCADE](https://github.com/Godsion-pro/snn_cnn_CASCADE) | SNN 게이팅 + CNN 캐스케이드 드론 탐지·팬틸트 추적 SoC — ~37 FPS |
-| [event-camera-aer-readout](https://github.com/Godsion-pro/event-camera-aer-readout) | 이벤트 카메라 2-D AER 판독 RTL, 45nm 합성 비교 — 출력 비트 −36.6% |
-| [sram-256x64-design-with-claude](https://github.com/Godsion-pro/sram-256x64-design-with-claude) | 45nm 256×64 SRAM macro 풀커스텀 설계 — DRC 0 / LVS MATCH |
-| [riscv-huskylens-game](https://github.com/Godsion-pro/riscv-huskylens-game) | FPGA RISC-V SoC + 비전 센서 연동 카드 게임 콘솔 |
-| [3x3-heatmap-processor](https://github.com/Godsion-pro/3x3-heatmap-processor) | 3×3 멀티코어 열확산 프로세서 + C++ self-checking TB |
+### 🛠️ Projects
 
-**Others** · [Jacobi-Iteration-dual-core-cpu](https://github.com/Godsion-pro/Jacobi-Iteration-dual-core-cpu) (Q15.16 듀얼코어) · [jtag-protocol](https://github.com/Godsion-pro/jtag-protocol) (IEEE 1149.1 TAP RTL)
+| | Project | 한 줄 소개 |
+|---|---|---|
+| 🧠 | [zynq-mnist-cnn-accelerator](https://github.com/Godsion-pro/zynq-mnist-cnn-accelerator) | Zynq 보드에 올린 MNIST CNN 가속기 — ARM 대비 13.33배 빠름 |
+| 🛸 | [snn_cnn_CASCADE](https://github.com/Godsion-pro/snn_cnn_CASCADE) | SNN으로 거르고 CNN으로 확인하는 드론 탐지·추적 시스템 — ~37 FPS |
+| 👁️ | [event-camera-aer-readout](https://github.com/Godsion-pro/event-camera-aer-readout) | 이벤트 카메라의 픽셀 이벤트를 영역 단위로 묶어 보내는 판독 회로 — 출력 비트 36.6% 감소 (1024×1024) |
+| 💾 | [sram-256x64-design-with-claude](https://github.com/Godsion-pro/sram-256x64-design-with-claude) | 6T 셀부터 macro까지 만든 45nm 256×64 SRAM — DRC 0 / LVS MATCH |
+| 🎮 | [riscv-huskylens-game](https://github.com/Godsion-pro/riscv-huskylens-game) | RISC-V CPU와 비전 센서로 만든 숫자 카드 게임기 |
+| 🔥 | [3x3-heatmap-processor](https://github.com/Godsion-pro/3x3-heatmap-processor) | 9개 코어가 열 확산을 나눠 계산하는 멀티코어 프로세서 |
 
-📫 sionsion29@gmail.com
+그 밖에 → [Jacobi 듀얼코어 CPU](https://github.com/Godsion-pro/Jacobi-Iteration-dual-core-cpu) · [JTAG TAP RTL](https://github.com/Godsion-pro/jtag-protocol)
